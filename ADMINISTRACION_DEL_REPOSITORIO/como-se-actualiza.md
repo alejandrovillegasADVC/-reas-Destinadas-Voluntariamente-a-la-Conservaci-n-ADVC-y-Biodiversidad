@@ -2,16 +2,15 @@
 
 ## Criterios de actualización y validación
 
-1. Toda fuente se consulta con fecha; sin fecha de consulta, se trata como no verificada.
-2. Nueva versión sustituye, no borra: la anterior queda marcada como obsoleta y se conserva como la versión citada.
-3. Enlace roto = registro en revisión: se busca copia archivada o fuente alternativa y se registra el cambio.
-4. Revisión por uso: cada vez que alguien consulta o usa un registro de este repositorio, verifica que siga vigente.
-5. Los huecos se registran, no se rellenan: lo que se buscó y no se encontró queda registrado, con dónde buscarlo después.
-6. **Propagación:** cuando un hecho cambia (ley, formato, cifra, fecha, estado), se actualiza **el mismo día en todas las páginas que lo citan**. Ninguna página cita una versión anterior de un hecho que otra página ya actualizó.
+1. Toda fuente se consulta con fecha; en caso de no haber fecha de consulta, se trata como no verificada.
+2. En caso de existir una nueva versión de algún documento, video o enlace, se sustituye, no se borra. La versión anterior queda marcada como obsoleta y se conserva como la versión citada.
+3. Si hay un enlace roto queda como registro en revisión. Se busca alguna copia archivada o fuente alternativa y se registra el cambio.
+4. Los huecos de información se registran, no se rellenan. Lo que se buscó y no se encontró queda registrado, con información de dónde buscarlo después.
+6. **Actualización.** Cuando algún tipo de información cambia (ley, formato, cifra, fecha, estado), se actualiza **en los siguientes 15 días hábiles en todas las páginas que lo citan**. Ninguna página cita una versión anterior de información que otra página ya actualizó.
 
 ## Permisos e información sensible
 
-Esta base de conocimiento es pública, pero nada sensible se publica en ella: los datos de contacto, actas de asamblea, datos de tenencia y de campo de las comunidades son sensibles: no se publican sin consentimiento y no se citan con nombres. El consentimiento libre, previo e informado (CLPI) no es solo referencia: es requisito del diseño.
+Esta base de conocimiento es pública, pero nada sensible se publica en ella, los datos de contacto, actas de asamblea, datos de tenencia y de campo de las comunidades son sensibles, no se publican sin consentimiento y no se citan con nombres. El consentimiento libre, previo e informado (CLPI) no es solo referencia, es requisito del diseño.
 
 ## Alcance
 
