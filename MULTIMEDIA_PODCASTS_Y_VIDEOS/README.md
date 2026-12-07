@@ -1,11 +1,11 @@
 # Multimedia, podcasts y videos
 
-Videos de la CONANP y el podcast del proyecto GreenMex. **Solo enlaces: ningún archivo de video o audio se guarda en este repositorio** (GitHub tiene un límite de espacio).
+Videos de la CONANP y el podcast sobre créditos de biodiversidad en México. **Solo enlaces: ningún archivo de video o audio se guarda en este repositorio** (GitHub tiene un límite de espacio).
 
 ## Páginas de esta sección
 
 - [Videos](videos.md) — Videos de la CONANP explicando qué es una ADVC y entregando certificados.
-- [Podcast](podcast.md) — «Créditos de biodiversidad en México»: enlaces a Spotify y a la carpeta de Drive del proyecto.
+- [Podcast](podcast.md) — «Créditos de biodiversidad en México»: enlaces a Spotify.
 
 ## También te puede interesar
 

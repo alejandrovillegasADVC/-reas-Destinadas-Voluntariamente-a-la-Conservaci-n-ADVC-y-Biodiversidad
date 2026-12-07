@@ -20,9 +20,9 @@ Brinda asesoría y asistencia técnica; el certificado queda registrado; y el cu
 
 La propiedad sigue siendo del propietario y la administración del área es suya, conforme a su Estrategia de Manejo. Lo que cambia es el estatus: el predio es un ANP federal, y eso obliga a cumplir lo que el certificado dice.
 
-## El punto que el proyecto GreenMex atiende
+## La brecha que queda por pagar
 
-El certificado no paga la protección. El propietario asume los costos de vigilar, conservar y reportar. El mecanismo piloto de créditos de biodiversidad (P5/P7) es lo que busca pagar esa protección en el tiempo, con un fideicomiso o fondo. Sin ese mecanismo, la protección depende de la voluntad y de los recursos del propietario — y esa es la brecha que el diagnóstico del Mes 1 documentó.
+El certificado no paga la protección. El propietario asume los costos de vigilar, conservar y reportar. Los mecanismos de créditos de biodiversidad buscan pagar esa protección en el tiempo, con un fideicomiso o fondo. Sin ese mecanismo, la protección depende de la voluntad y de los recursos del propietario.
 
 ## Para seguir
 

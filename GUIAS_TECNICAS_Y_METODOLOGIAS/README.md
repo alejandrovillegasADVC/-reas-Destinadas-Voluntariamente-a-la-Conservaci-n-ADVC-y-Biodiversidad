@@ -1,6 +1,6 @@
 # Guías técnicas y metodologías
 
-Metodologías, guías de medición, formatos, listas de verificación y herramientas para diseñar y operar el mecanismo piloto.
+Metodologías, guías de medición, formatos, listas de verificación y herramientas para diseñar y operar mecanismos de conservación.
 
 ## Páginas de esta sección
 

@@ -1,6 +1,6 @@
 # Podcast: «Créditos de biodiversidad en México»
 
-Serie de audio del proyecto GreenMex sobre créditos de biodiversidad en México. **Solo enlaces: ningún archivo de audio se guarda en este repositorio.**
+Serie de audio sobre créditos de biodiversidad en México. **Solo enlaces: ningún archivo de audio se guarda en este repositorio.**
 
 - Programa en Spotify: <https://open.spotify.com/show/4B9hIxNe4sdQF1MEJ0HJAm>
 
@@ -11,9 +11,7 @@ Serie de audio del proyecto GreenMex sobre créditos de biodiversidad en México
 
 ## Episodios 3 en adelante
 
-Los episodios 3 («¿Con quién lo hago?»), 4 (adicionalidad) y 5 («¿Cuánto dura el resultado?», permanencia) se entregan de forma privada. El episodio 6 (MRV y muestreo) se producirá el 12 de diciembre de 2026 si se aprueba. Los materiales del podcast están en la carpeta de Drive del proyecto:
-
-- Carpeta de Drive «Créditos de biodiversidad en México»: <https://drive.google.com/drive/folders/1sf1bUKaKV7PABJGvTIcGrHpEBZSmaMYY>
+Los episodios 3 («¿Con quién lo hago?»), 4 (adicionalidad) y 5 («¿Cuánto dura el resultado?», permanencia) también forman parte de la serie.
 
 ## También te puede interesar
 

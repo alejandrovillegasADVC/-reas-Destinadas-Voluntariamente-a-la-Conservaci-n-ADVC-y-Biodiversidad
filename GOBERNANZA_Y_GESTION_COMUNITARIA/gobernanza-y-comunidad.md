@@ -14,11 +14,11 @@ El propietario administra el área certificada conforme a su Estrategia de Manej
 
 ## Consentimiento libre, previo e informado
 
-El consentimiento libre, previo e informado (CLPI) no es solo una referencia: es requisito del diseño de este repositorio y del proyecto GreenMex. Los datos de contacto, las actas de asamblea, los datos de tenencia y de campo de las comunidades son sensibles: no se suben sin consentimiento, no se citan con nombres en los productos y no se comparten fuera del equipo del proyecto.
+El consentimiento libre, previo e informado (CLPI) no es solo una referencia: es requisito del diseño de este repositorio. Los datos de contacto, las actas de asamblea, los datos de tenencia y de campo de las comunidades son sensibles: no se publican aquí sin consentimiento y no se citan con nombres.
 
 ## Participación y beneficios
 
-La Ley prevé que, con base en los niveles de certificación, las autoridades definan el acceso de los propietarios a los instrumentos económicos (art. 77 BIS, fracción III). El mecanismo piloto de créditos de biodiversidad del proyecto GreenMex busca precisamente pagar la conservación en el tiempo, con un fideicomiso o fondo.
+La Ley prevé que, con base en los niveles de certificación, las autoridades definan el acceso de los propietarios a los instrumentos económicos (art. 77 BIS, fracción III). Los créditos de biodiversidad buscan pagar la conservación en el tiempo, con un fideicomiso o fondo.
 
 Para profundizar en tenencia, asamblea y acuerdo con la comunidad, escucha el episodio 3 del podcast «Créditos de biodiversidad en México», «¿Con quién lo hago?», en la sección de [podcast](../MULTIMEDIA_PODCASTS_Y_VIDEOS/podcast.md).
 

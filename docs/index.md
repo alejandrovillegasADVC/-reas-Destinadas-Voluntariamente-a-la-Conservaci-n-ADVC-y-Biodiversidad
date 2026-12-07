@@ -25,7 +25,7 @@ Para pueblos y comunidades indígenas y afromexicanas, ejidos y comunidades, pro
 | [Gobernanza y gestión comunitaria](../GOBERNANZA_Y_GESTION_COMUNITARIA/) | La gobernanza del predio certificado, los deberes del propietario y qué sucede una vez certificado |
 | [Formatos, plantillas y herramientas](../FORMATOS_PLANTILLAS_Y_HERRAMIENTAS/) | La lista de documentos del trámite CNANP-00-005-B y el cambio vigente desde julio de 2026 |
 | [Multimedia, podcasts y videos](../MULTIMEDIA_PODCASTS_Y_VIDEOS/) | Videos de la CONANP y el podcast «Créditos de biodiversidad en México» (solo enlaces) |
-| [Administración del repositorio](../ADMINISTRACION_DEL_REPOSITORIO/) | Catálogo de documentos del proyecto GreenMex y cómo se actualiza este repositorio |
+| [Administración del repositorio](../ADMINISTRACION_DEL_REPOSITORIO/) | Cómo se actualiza este repositorio |
 
 También puedes ir directo a las [preguntas frecuentes](preguntas-frecuentes.md) o a los [enlaces oficiales](enlaces-oficiales.md) de CONANP y SEMARNAT.
 
@@ -34,8 +34,8 @@ También puedes ir directo a las [preguntas frecuentes](preguntas-frecuentes.md)
 - **Quiero certificar mi predio:** lee [los cinco pasos](../GUIAS_TECNICAS_Y_METODOLOGIAS/los-cinco-pasos.md) y [los documentos del trámite](../FORMATOS_PLANTILLAS_Y_HERRAMIENTAS/documentos-del-tramite.md).
 - **Ya certifiqué:** ve a [una vez certificado](../GOBERNANZA_Y_GESTION_COMUNITARIA/una-vez-certificado.md).
 - **Quiero entender la figura:** empieza por [qué es una ADVC](../MARCO_NORMATIVO_Y_CERTIFICACION/que-es-una-advc.md).
-- **Soy técnico o asesor:** ve a las [guías técnicas](../GUIAS_TECNICAS_Y_METODOLOGIAS/) y al [catálogo](../ADMINISTRACION_DEL_REPOSITORIO/catalogo.md).
+- **Soy técnico o asesor:** ve a las [guías técnicas](../GUIAS_TECNICAS_Y_METODOLOGIAS/).
 
 ---
 
-*Base de conocimiento del Producto 3 (Mes 2) del proyecto GreenMex — Fortalecimiento institucional de las ADVC y diseño de un mecanismo piloto de créditos de biodiversidad (CONAFOR · CONANP · FAO · GEF). Contenido con fecha de diciembre de 2026; las fuentes oficiales se citan en cada página.*
+*Base de conocimiento sobre certificación de ADVC en México. Contenido con fecha de diciembre de 2026; las fuentes oficiales se citan en cada página.*
