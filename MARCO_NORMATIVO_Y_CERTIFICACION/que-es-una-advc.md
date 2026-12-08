@@ -2,7 +2,7 @@
 
 Un Área Destinada Voluntariamente a la Conservación (ADVC) es un predio cuyos dueños deciden, por su propia voluntad, dedicarlo a la conservación, y que la Secretaría de Medio Ambiente y Recursos Naturales (SEMARNAT), por conducto de la Comisión Nacional de Áreas Naturales Protegidas (CONANP), reconoce con un certificado como área natural protegida de competencia federal.
 
-## La base legal, en palabras llanas
+## Base legal para las ADVC
 
 - **LGEEPA, artículo 46, fracción XI:** las ADVC son una categoría de áreas naturales protegidas de competencia de la Federación, al mismo nivel formal que un parque nacional o un monumento natural.
 - **LGEEPA, artículo 55 BIS:** una ADVC es un predio que puede presentar cualquiera de las características y elementos biológicos de las ANP (artículos 48 a 55), proveer servicios ambientales, o que por su ubicación favorezca los objetivos del artículo 45 de la Ley. Para tal efecto, la Secretaría emite un certificado. Además: «Dichos predios se considerarán como áreas productivas dedicadas a una función de interés público».
