@@ -30,8 +30,7 @@ No, por sí sola. El certificado reconoce y protege, pero no paga. Los instrumen
 
 ## ¿Necesito ser ejido o comunidad para certificar?
 
-No. Puede certificar cualquier propietario: pueblos y comunidades indígenas y afromexicanas, organizaciones sociales, personas morales públicas o privadas y personas físicas. Para ejidos y comunidades, sí es indispensable el acta de asamblea que exprese la voluntad de certificar.
-
+No. Puede certificar cualquier propietario, pueblos y comunidades indígenas y afromexicanas, organizaciones sociales, personas morales públicas o privadas y personas físicas. 
 ## Para seguir
 
 - [Página principal](index.md)
