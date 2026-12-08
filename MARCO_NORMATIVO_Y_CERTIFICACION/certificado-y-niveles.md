@@ -28,7 +28,7 @@ Los niveles vigentes, publicados por la CONANP en «Niveles de Certificación AD
 En total, la tabla de junio de 2026 asigna nivel a 623 certificados (del CONANP-01/2002 al CONANP-661/2026). La tabla asigna el nivel a cada certificado; los criterios de asignación son los de los artículos 130 y 131 del Reglamento (los umbrales —7 o más, 4 a 6, al menos 3 aspectos— están en el texto del art. 131 y los corrobora la consulta temática de SEMARNAT-DGEIA con fuente CONANP, mayo de 2026).
 
 - Documento oficial: <https://advc.conanp.gob.mx/wp-content/uploads/2026/07/Niveles-de-certificación-ADVC-Junio-2026.pdf>
-- Página que lo publica: <https://advc.conanp.gob.mx/niveles-de-certificacion/>
+- Los criterios de cada nivel están en el texto del Reglamento, art. 131; la numeralia vigente está en CONANP/SIMEC: <https://simec.conanp.gob.mx/informacion/numeralia/advc>
 
 ## Para seguir
 

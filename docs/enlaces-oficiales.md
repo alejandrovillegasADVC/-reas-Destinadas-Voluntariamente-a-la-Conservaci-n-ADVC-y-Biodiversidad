@@ -5,8 +5,8 @@
 | Portal de ADVC de CONANP (inicio, tres pasos, multimedia) | <https://advc.conanp.gob.mx/> |
 | Certificación: solicitud y anexos | <https://advc.conanp.gob.mx/certificacion/> |
 | Listado oficial de ADVC (octubre de 2026, ~649 certificados) | <https://advc.conanp.gob.mx/wp-content/uploads/2026/11/Listado_ADVC_octubre2026.pdf> |
-| Niveles de certificación | <https://advc.conanp.gob.mx/niveles-de-certificacion/> |
-| Niveles de certificación ADVC, junio de 2026 (PDF con los 3 niveles) | <https://advc.conanp.gob.mx/wp-content/uploads/2026/07/Niveles-de-certificación-ADVC-Junio-2026.pdf> |
+| Numeralia vigente de ADVC (CONANP/SIMEC, 658 al 30 de noviembre de 2026) | <https://simec.conanp.gob.mx/informacion/numeralia/advc> |
+| Niveles de certificación ADVC, junio de 2026 (PDF con los 3 niveles y sus criterios, arts. 130 y 131 del Reglamento) | <https://advc.conanp.gob.mx/wp-content/uploads/2026/07/Niveles-de-certificación-ADVC-Junio-2026.pdf> |
 | Formato B y requisitos del trámite (Catálogo Nacional) | <https://catalogonacional.gob.mx/FichaTramite?traHomoclave=CNANP-00-005-B> |
 | Recomendaciones para elaborar la solicitud (CONANP, 2022) | <https://advc.conanp.gob.mx/wp-content/uploads/2022/07/RECOMENDACIONES-PARA-LA-ELABORACION-DE-LA-SOLICITUD-DE-CERTIFICACION-DE-ADVC.pdf> |
 | CONANP (institución) | <https://www.gob.mx/conanp> |

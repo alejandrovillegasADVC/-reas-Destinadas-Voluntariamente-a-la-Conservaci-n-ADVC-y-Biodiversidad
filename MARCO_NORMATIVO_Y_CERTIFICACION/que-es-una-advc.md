@@ -19,7 +19,7 @@ Es donde más confusión hay:
 
 ## Cuántas hay
 
-Alrededor de 649 certificados en el Listado oficial de ADVC de CONANP de octubre de 2026. Oaxaca es el estado con más ADVC: 154 con corte a mayo de 2024 (numeralia CONANP).
+Alrededor de 649 certificados en el Listado oficial de ADVC de CONANP de octubre de 2026. La numeralia vigente de CONANP (SIMEC) registra 658 ADVC al 30 de noviembre de 2026. Oaxaca es el estado con más ADVC: 154 con corte a mayo de 2024 (numeralia CONANP).
 
 - Listado oficial de ADVC (octubre de 2026): <https://advc.conanp.gob.mx/wp-content/uploads/2026/11/Listado_ADVC_octubre2026.pdf>
 

@@ -2,7 +2,7 @@
 
 ## ¿Cuánto cuesta certificar?
 
-No cuesta: la CONANP presenta el proceso como sencillo y gratuito (verificado en su portal el 2 de diciembre de 2026).
+No cuesta: la CONANP presenta el proceso como sencillo y gratuito en su portal (infografía y video; verificado el 2 de diciembre de 2026).
 
 ## ¿Cuánto tarda?
 
