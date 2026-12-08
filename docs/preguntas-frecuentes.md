@@ -22,7 +22,7 @@ El propietario, conforme a su Estrategia de Manejo. La CONANP asesora y es fedat
 
 ## ¿Se puede cancelar el certificado?
 
-Sí, en los supuestos del Reglamento (arts. 133, 133 BIS y 134): el propio listado oficial advierte que la superficie certificada está sujeta a cambios por esos artículos.
+Sí, en los supuestos del Reglamento (arts. 133, 133 BIS y 134), el propio listado oficial advierte que la superficie certificada está sujeta a cambios por esos artículos.
 
 ## ¿La certificación me da dinero?
 
