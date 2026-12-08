@@ -9,7 +9,7 @@
 | Niveles de certificación ADVC, junio de 2026 (PDF con los 3 niveles y sus criterios, arts. 130 y 131 del Reglamento) | <https://advc.conanp.gob.mx/wp-content/uploads/2026/07/Niveles-de-certificación-ADVC-Junio-2026.pdf> |
 | Formato B y requisitos del trámite (Catálogo Nacional) | <https://catalogonacional.gob.mx/FichaTramite?traHomoclave=CNANP-00-005-B> |
 | Ficha oficial del trámite CNANP-00-005-B (gob.mx) | <https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=CNANP-00-005-B> |
-| Formato de solicitud CNANP-00-005-B (PDF, en este repositorio) | [Formato-CNANP-00-005-B.pdf](../FORMATOS_PLANTILLAS_Y_HERRAMIENTAS/Formato-CNANP-00-005-B.pdf) |
+| Formato de solicitud CNANP-00-005-B (PDF, en este repositorio) | [CNANP-00-005-B.pdf](../FORMATOS_PLANTILLAS_Y_HERRAMIENTAS/CNANP-00-005-B.pdf) |
 | Formato oficial (portal de CONANP, Descargables) | <https://advc.conanp.gob.mx/descargables/> |
 | Recomendaciones para elaborar la solicitud (CONANP, 2022) | <https://advc.conanp.gob.mx/wp-content/uploads/2022/07/RECOMENDACIONES-PARA-LA-ELABORACION-DE-LA-SOLICITUD-DE-CERTIFICACION-DE-ADVC.pdf> |
 | CONANP (institución) | <https://www.gob.mx/conanp> |

@@ -14,7 +14,7 @@ La ficha oficial del trámite en gob.mx lo describe así:
 - **Vigencia:** 5,475 días (15 años).
 - **Dependencia:** Comisión Nacional de Áreas Naturales Protegidas. **Unidad Administrativa:** Dirección General de Conservación. **Ámbito:** Administración Pública Federal.
 - **Modalidad:** presencial (única modalidad).
-- **Formato descargable:** «Solicitud de certificado de Áreas Naturales Protegidas con la categoría de Áreas Destinadas Voluntariamente a la Conservación» (PDF, 16 páginas, formato FF-CNANP-005 vigente): [Formato-CNANP-00-005-B.pdf](Formato-CNANP-00-005-B.pdf). Copia en este repositorio; el original está en el portal de CONANP, sección Descargables: <https://advc.conanp.gob.mx/descargables/>
+- **Formato descargable:** «Solicitud de certificado de Áreas Naturales Protegidas con la categoría de Áreas Destinadas Voluntariamente a la Conservación» (PDF, 16 páginas, formato FF-CNANP-005 vigente): [CNANP-00-005-B.pdf](CNANP-00-005-B.pdf). Copia en este repositorio; el original está en el portal de CONANP, sección Descargables: <https://advc.conanp.gob.mx/descargables/>
 
 
 ## Lista de verificación
@@ -38,7 +38,7 @@ El acuerdo de SEMARNAT publicado en el DOF el 22 de julio de 2026 (en vigor el 2
 
 - Acuerdo de simplificación de trámites CONANP (DOF 22 jul 2026): <https://dof.gob.mx/nota_detalle.php?codigo=5794451&fecha=22/07/2026>
 
-**Usa el formato vigente.** Si tienes una versión anterior del formato FF-CNANP-005, descarga el vigente aquí: [Formato-CNANP-00-005-B.pdf](Formato-CNANP-00-005-B.pdf).
+**Usa el formato vigente.** Si tienes una versión anterior del formato FF-CNANP-005, descarga el vigente aquí: [CNANP-00-005-B.pdf](CNANP-00-005-B.pdf).
 
 ## Para seguir
 
