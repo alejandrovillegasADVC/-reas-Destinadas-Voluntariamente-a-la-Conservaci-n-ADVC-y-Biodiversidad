@@ -1,6 +1,6 @@
 # Guías y materiales
 
-Materiales de apoyo para entender la figura y preparar la solicitud. Todos son enlaces a las fuentes originales; ningún archivo se guarda en este repositorio.
+Materiales de apoyo para entender la figura y preparar la solicitud. 
 
 ## De la CONANP
 
