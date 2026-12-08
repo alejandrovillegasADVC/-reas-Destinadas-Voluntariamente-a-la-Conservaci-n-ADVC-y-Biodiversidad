@@ -8,22 +8,6 @@ La CONANP resume el proceso en la infografía "¿Cómo certifico mi predio?" en 
 4. **La CONANP, junto con el propietario, realiza una visita de campo al predio.**
 5. **Se expide el certificado, de ser el caso.**
 
-## Los siete pasos según la ficha oficial de gob.mx
-
-La ficha oficial del trámite CNANP-00-005-B en gob.mx describe el procedimiento en siete pasos. Complementan los cinco de la infografía de CONANP; dos puntos que la infografía no detalla son el paso de prevención y la resolución final:
-
-1. **Consultar los requisitos.**
-2. **Descargar el formato y requisitarlo correctamente en su totalidad.**
-3. **Ingresar la solicitud con los requisitos y documentos en oficinas centrales de la CONANP.**
-4. **La CONANP revisará la solicitud y los documentos anexos.**
-5. **Prevención:** si la información está incompleta, la CONANP prevendrá al promovente para que subsane las omisiones o presente la información faltante.
-6. **Visita de campo:** si cumple o se desahoga el requerimiento, la CONANP realizará una visita de campo para evaluar y dictaminar el estado del predio.
-7. **Resolución:** la CONANP resolverá emitir o negar el certificado.
-
-La ficha publica además un **tiempo de respuesta de 90 días hábiles** y una **vigencia de 5,475 días (15 años)**. La solicitud se presenta en las [oficinas de CONANP](../FORMATOS_PLANTILLAS_Y_HERRAMIENTAS/oficinas-conanp.md), de lunes a viernes de 09:00 a 18:00 horas.
-
-- Ficha oficial del trámite (gob.mx): <https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=CNANP-00-005-B>
-
 ## Tres sectores
 
 La página de la CONANP distingue tres sectores, cada uno con su enlace al formato:
