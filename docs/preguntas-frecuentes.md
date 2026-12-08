@@ -35,4 +35,4 @@ No. Puede certificar cualquier propietario, pueblos y comunidades indígenas y a
 
 - [Página principal](index.md)
 - [Enlaces oficiales](enlaces-oficiales.md)
-- [Los cinco pasos para certificarse](../GUIAS_TECNICAS_Y_METODOLOGIAS/los-cinco-pasos.md)
+- [Los cinco pasos para certificarse](../Guías%20técnicas%20y%20metodologías/los-cinco-pasos.md)

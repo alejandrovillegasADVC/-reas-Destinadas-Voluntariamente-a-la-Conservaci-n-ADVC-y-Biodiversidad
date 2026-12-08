@@ -20,21 +20,21 @@ Para pueblos y comunidades indígenas y afromexicanas, ejidos y comunidades, pro
 
 | Sección | Qué encuentras |
 |---|---|
-| [Marco normativo y certificación](../MARCO_NORMATIVO_Y_CERTIFICACION/) | Qué es una ADVC, de dónde salió la herramienta, para qué sirve, quién puede certificar, qué contiene el certificado y los niveles de certificación |
-| [Guías técnicas y metodologías](../GUIAS_TECNICAS_Y_METODOLOGIAS/) | Los cinco pasos para certificarse, la Estrategia de Manejo y las guías y materiales de apoyo |
-| [Gobernanza y gestión comunitaria](../GOBERNANZA_Y_GESTION_COMUNITARIA/) | La gobernanza del predio certificado, los deberes del propietario y qué sucede una vez certificado |
-| [Formatos, plantillas y herramientas](../FORMATOS_PLANTILLAS_Y_HERRAMIENTAS/) | La lista de documentos del trámite CNANP-00-005-B, las oficinas de CONANP y el cambio vigente desde julio de 2026 |
-| [Multimedia y videos](../MULTIMEDIA_Y_VIDEOS/) | Videos de la CONANP (solo enlaces) |
-| [Administración del repositorio](../ADMINISTRACION_DEL_REPOSITORIO/) | Cómo se actualiza este repositorio |
+| [Marco normativo y certificación](../Marco%20normativo%20y%20certificación/) | Qué es una ADVC, de dónde salió la herramienta, para qué sirve, quién puede certificar, qué contiene el certificado y los niveles de certificación |
+| [Guías técnicas y metodologías](../Guías%20técnicas%20y%20metodologías/) | Los cinco pasos para certificarse, la Estrategia de Manejo y las guías y materiales de apoyo |
+| [Gobernanza y gestión comunitaria](../Gobernanza%20y%20gestión%20comunitaria/) | La gobernanza del predio certificado, los deberes del propietario y qué sucede una vez certificado |
+| [Formatos, plantillas y herramientas](../Formatos,%20plantillas%20y%20herramientas/) | La lista de documentos del trámite CNANP-00-005-B, las oficinas de CONANP y el cambio vigente desde julio de 2026 |
+| [Multimedia y videos](../Multimedia%20y%20videos/) | Videos de la CONANP (solo enlaces) |
+| [Administración del repositorio](../Administración%20del%20repositorio/) | Cómo se actualiza este repositorio |
 
 También puedes ir directo a las [preguntas frecuentes](preguntas-frecuentes.md) o a los [enlaces oficiales](enlaces-oficiales.md) de CONANP y SEMARNAT.
 
 ## ¿Por dónde empiezo?
 
-- **Quiero certificar mi predio:** lee [los cinco pasos](../GUIAS_TECNICAS_Y_METODOLOGIAS/los-cinco-pasos.md) y [los documentos del trámite](../FORMATOS_PLANTILLAS_Y_HERRAMIENTAS/documentos-del-tramite.md).
-- **Ya certifiqué:** ve a [una vez certificado](../GOBERNANZA_Y_GESTION_COMUNITARIA/una-vez-certificado.md).
-- **Quiero entender la figura:** empieza por [qué es una ADVC](../MARCO_NORMATIVO_Y_CERTIFICACION/que-es-una-advc.md).
-- **Soy técnico o asesor:** ve a las [guías técnicas](../GUIAS_TECNICAS_Y_METODOLOGIAS/).
+- **Quiero certificar mi predio:** lee [los cinco pasos](../Guías%20técnicas%20y%20metodologías/los-cinco-pasos.md) y [los documentos del trámite](../Formatos,%20plantillas%20y%20herramientas/documentos-del-tramite.md).
+- **Ya certifiqué:** ve a [una vez certificado](../Gobernanza%20y%20gestión%20comunitaria/una-vez-certificado.md).
+- **Quiero entender la figura:** empieza por [qué es una ADVC](../Marco%20normativo%20y%20certificación/que-es-una-advc.md).
+- **Soy técnico o asesor:** ve a las [guías técnicas](../Guías%20técnicas%20y%20metodologías/).
 
 ---
 
