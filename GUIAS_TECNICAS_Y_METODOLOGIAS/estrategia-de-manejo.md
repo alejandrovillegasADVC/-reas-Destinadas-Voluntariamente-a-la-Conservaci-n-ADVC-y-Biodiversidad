@@ -1,4 +1,4 @@
-# La Estrategia de Manejo: el corazón del certificado
+# La Estrategia de Manejo
 
 La Estrategia de Manejo es el documento que dice cómo se va a cuidar el predio y qué se puede hacer en él. Debe incluir:
 
