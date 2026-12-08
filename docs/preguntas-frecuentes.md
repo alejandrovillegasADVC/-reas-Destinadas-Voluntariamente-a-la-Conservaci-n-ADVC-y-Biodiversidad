@@ -2,11 +2,11 @@
 
 ## ¿Cuánto cuesta certificar?
 
-No cuesta: la CONANP presenta el proceso como sencillo y gratuito en su portal (infografía y video; verificado el 2 de diciembre de 2026).
+No tiene costo alguno, la CONANP presenta el proceso como sencillo y gratuito en su portal.
 
 ## ¿Cuánto tarda?
 
-La ficha oficial del trámite CNANP-00-005-B en gob.mx publica un tiempo de respuesta de **90 días hábiles**. La Ley no fija un plazo de resolución; los plazos de 30 días hábiles / 25 días naturales que aparecen en las notas del acuerdo de simplificación de julio de 2026 corresponden a otros trámites, no a este.
+La ficha oficial del trámite CNANP-00-005-B publica un tiempo de respuesta de **90 días hábiles**. La Ley no fija un plazo de resolución; los plazos de 30 días hábiles.
 
 ## ¿Puedo seguir usando mi predio?
 
