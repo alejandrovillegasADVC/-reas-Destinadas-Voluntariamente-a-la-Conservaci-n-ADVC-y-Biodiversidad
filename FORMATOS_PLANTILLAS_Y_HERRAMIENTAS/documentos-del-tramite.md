@@ -14,9 +14,7 @@ La ficha oficial del trámite en gob.mx lo describe así:
 - **Vigencia:** 5,475 días (15 años).
 - **Dependencia:** Comisión Nacional de Áreas Naturales Protegidas. **Unidad Administrativa:** Dirección General de Conservación. **Ámbito:** Administración Pública Federal.
 - **Modalidad:** presencial (única modalidad).
-- **Formato descargable:** «Solicitud de certificado de Áreas Naturales Protegidas con la categoría de Áreas Destinadas Voluntariamente a la Conservación» (PDF): <https://www.gob.mx/cms/uploads/attachment/file/1101882/CNANP-00-005.pdf>
-
-- Ficha oficial del trámite (gob.mx): <https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=CNANP-00-005-B>
+- **Formato descargable:** «Solicitud de certificado de Áreas Naturales Protegidas con la categoría de Áreas Destinadas Voluntariamente a la Conservación» (PDF): [<https://www.gob.mx/cms/uploads/attachment/file/1101882/CNANP-00-005.pdf>](https://www.renatra.atdt.gob.mx/documento-publico/1564)
 
 ## Lista de verificación
 
