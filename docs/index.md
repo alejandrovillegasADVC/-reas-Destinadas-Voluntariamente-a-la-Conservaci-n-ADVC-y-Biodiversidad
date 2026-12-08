@@ -14,7 +14,7 @@ Tres cosas que una ADVC **no** es:
 
 ## ¿Para quién es este repositorio?
 
-Para pueblos y comunidades indígenas y afromexicanas, ejidos y comunidades, propietarios privados y personas morales que quieren certificar su predio; para los técnicos y asesores que los acompañan; y para el personal de CONANP, CONAFOR y otras instituciones que trabajan con ADVC.
+Para pueblos y comunidades indígenas y afromexicanas, ejidos y comunidades, propietarios privados y personas morales que quieren certificar su predio; para los técnicos y asesores que los acompañan; y para el personal de CONANP, CONAFOR y otras instituciones que trabajan directa e indirectamente con ADVC.
 
 ## Navegación
 
