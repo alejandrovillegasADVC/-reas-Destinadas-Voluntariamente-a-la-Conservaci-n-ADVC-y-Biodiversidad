@@ -1,6 +1,6 @@
 # Marco normativo y certificación
 
-Leyes, reglamento, decretos, acuerdos, listados oficiales y documentos institucionales: qué se puede hacer y quién lo decide.
+Leyes, reglamentos, decretos, acuerdos, listados oficiales y documentos institucionales.
 
 ## Páginas de esta sección
 
