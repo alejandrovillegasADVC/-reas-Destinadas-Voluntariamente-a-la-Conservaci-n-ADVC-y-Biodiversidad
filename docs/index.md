@@ -1,6 +1,6 @@
 # Areas Destinadas Voluntariamente a la Conservacion (ADVC)
 
-Base de conocimiento sobre la certificación de ADVC en México: qué son, para qué sirven, de dónde salió la herramienta, cómo se certifica un predio y qué pasa después de certificarlo. Toda la información en un solo lugar, para que todos los actores tengan la misma.
+Este sitio es una base de conocimiento sobre la certificación de ADVC en México. Aquí puedes encontrar qué son, para qué sirven, de dónde salió la herramienta, cómo se certifica un predio y qué pasa después de certificarlo. Toda la información en un solo lugar, para que todas las personas interesadas en formar una ADVC cuenten con la información necesaria que les ayude a aclarar dudas y a decidir con conocimiento.
 
 ## ¿Qué es una ADVC?
 
