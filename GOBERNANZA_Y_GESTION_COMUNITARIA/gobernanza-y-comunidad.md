@@ -4,7 +4,7 @@ La certificación de una ADVC es una decisión del propietario del predio, y en 
 
 ## La asamblea decide
 
-Para ejidos y comunidades, la solicitud debe incluir la resolución de la asamblea ejidal o comunal en la que se manifieste la voluntad de destinar sus predios a la conservación (LGEEPA, art. 77 BIS, fracción I). Es un requisito central, en términos de la Ley Agraria: sin el acuerdo de la asamblea no hay certificación.
+Para ejidos y comunidades, la solicitud debe incluir la resolución de la asamblea ejidal o comunal en la que se manifieste la voluntad de destinar sus predios a la conservación (LGEEPA, art. 77 BIS, fracción I). Es un requisito central, en términos de la Ley Agraria sin el acuerdo de la asamblea no hay certificación.
 
 El acta de asamblea donde el ejido o comunidad expresa su voluntad de certificar el predio forma parte de los [documentos del trámite](../FORMATOS_PLANTILLAS_Y_HERRAMIENTAS/documentos-del-tramite.md).
 
