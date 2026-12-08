@@ -4,8 +4,6 @@ La ficha oficial del trámite en gob.mx publica diez oficinas donde se realiza e
 
 - Ficha oficial del trámite (gob.mx): <https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=CNANP-00-005-B>
 
-La ficha de gob.mx no publica teléfono ni correo electrónico para este trámite (solo el widget de Ventanilla 079). El teléfono 54497000, ext. 17036, que aparece en la página de [los cinco pasos](../GUIAS_TECNICAS_Y_METODOLOGIAS/los-cinco-pasos.md), viene de la ficha del Catálogo Nacional de Trámites, no de gob.mx.
-
 ## Oficinas centrales
 
 **Comisión Nacional de Áreas Naturales Protegidas — Oficinas Centrales**
