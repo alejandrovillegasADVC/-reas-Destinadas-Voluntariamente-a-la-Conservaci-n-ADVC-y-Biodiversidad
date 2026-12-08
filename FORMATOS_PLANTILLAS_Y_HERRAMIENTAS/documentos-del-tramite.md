@@ -6,7 +6,7 @@ Formato de solicitud: **CNANP-00-005-B**, modalidad "Identificación e inclusió
 
 La ficha oficial del trámite en gob.mx lo describe así:
 
-- **Nombre oficial:** «Áreas Naturales Protegidas con la categoría de Áreas Destinadas Voluntariamente a la Conservación establecidas mediante certificado». Homoclave **CNANP-00-005-B**.
+- **Nombre oficial:** "Áreas Naturales Protegidas con la categoría de Áreas Destinadas Voluntariamente a la Conservación establecidas mediante certificado". Homoclave **CNANP-00-005-B**.
 - **Descripción:** con este trámite las personas interesadas en destinar voluntariamente a la conservación un predio de su propiedad, que cumpla alguna(s) característica(s) relevante(s) del Reglamento de la LGEEPA en materia de ANP, pueden solicitar a la CONANP su certificación para que sea considerada ANP con la categoría de ADVC.
 - **Dirigido a:** «Comunidades campesinas». **¿Quién puede realizarlo?** Persona Física: sí. Persona Moral: sí.
 - **Costo:** gratuito.
