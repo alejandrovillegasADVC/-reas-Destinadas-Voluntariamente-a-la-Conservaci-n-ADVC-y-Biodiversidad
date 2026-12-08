@@ -2,7 +2,7 @@
 
 ## Contenido del certificado (Reglamento, art. 129)
 
-El certificado que emite la CONANP reconoce al predio como área natural protegida de competencia federal y contiene:
+El certificado que emite la CONANP reconoce al predio como área natural protegida de competencia federal y contiene lo siguiente:
 
 1. Nombre del propietario.
 2. Denominación, ubicación, superficie y colindancias del área.
@@ -15,9 +15,9 @@ El certificado queda registrado en el Registro Nacional de Áreas Naturales Prot
 
 ## Niveles de certificación (LGEEPA, art. 77 BIS, fracción III)
 
-La Secretaría puede establecer diferentes niveles de certificación en función de las características físicas y biológicas generales y el estado de conservación de los predios, así como del plazo por el que se emite el certificado y su estrategia de manejo. Con base en estos niveles, las autoridades correspondientes definen y determinan el acceso a los instrumentos económicos que tendrán los propietarios.
+La Secretaría puede establecer diferentes niveles de certificación en función de las características físicas y biológicas generales y del estado de conservación de los predios, así como del plazo por el que se emite el certificado y su estrategia de manejo. Con base en estos niveles, las autoridades correspondientes definen y determinan el acceso a los instrumentos económicos que pueden tener los propietarios.
 
-Los niveles vigentes, publicados por la CONANP en «Niveles de Certificación ADVC, junio de 2026» (conforme a los artículos 130 y 131 del Reglamento y al Artículo Tercero Transitorio del decreto que reformó el Reglamento, publicado en el DOF el 21 de mayo de 2014), son tres:
+Los niveles vigentes, publicados por la CONANP en "Niveles de Certificación ADVC" (conforme a los artículos 130 y 131 del Reglamento y al Artículo Tercero Transitorio del decreto que reformó el Reglamento, publicado en el DOF el 21 de mayo de 2014), son tres:
 
 | Nivel | Certificados con ese nivel (junio de 2026) | Criterio (art. 131 del Reglamento) |
 |---|---:|---|
