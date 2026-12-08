@@ -14,7 +14,7 @@ Materiales de apoyo para entender la figura y preparar la solicitud. Todos son e
 
 ## Videos
 
-Los videos están en la sección [Multimedia, podcasts y videos](../MULTIMEDIA_PODCASTS_Y_VIDEOS/videos.md), solo como enlaces.
+Los videos están en la sección [Multimedia y videos](../MULTIMEDIA_Y_VIDEOS/videos.md), solo como enlaces.
 
 ## Para seguir
 

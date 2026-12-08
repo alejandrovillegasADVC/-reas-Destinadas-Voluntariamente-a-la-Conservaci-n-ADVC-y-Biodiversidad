@@ -11,7 +11,7 @@ Este repositorio reúne, en un solo lugar y con la misma información para todos
 - `GUIAS_TECNICAS_Y_METODOLOGIAS/` — Los cinco pasos, la Estrategia de Manejo y las guías y materiales.
 - `GOBERNANZA_Y_GESTION_COMUNITARIA/` — Gobernanza del predio certificado y qué sucede una vez certificado.
 - `FORMATOS_PLANTILLAS_Y_HERRAMIENTAS/` — Documentos del trámite CNANP-00-005-B.
-- `MULTIMEDIA_PODCASTS_Y_VIDEOS/` — Videos y podcast, solo como enlaces (nunca archivos de video o audio dentro del repositorio).
+- `MULTIMEDIA_Y_VIDEOS/` — Videos, solo como enlaces (nunca archivos de video dentro del repositorio).
 - `ADMINISTRACION_DEL_REPOSITORIO/` — Criterios para mantener este repositorio actualizado.
 
 ## Publicación como página

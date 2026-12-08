@@ -18,9 +18,7 @@ El consentimiento libre, previo e informado (CLPI) no es solo una referencia: es
 
 ## Participación y beneficios
 
-La Ley prevé que, con base en los niveles de certificación, las autoridades definan el acceso de los propietarios a los instrumentos económicos (art. 77 BIS, fracción III). Los créditos de biodiversidad buscan pagar la conservación en el tiempo, con un fideicomiso o fondo.
-
-Para profundizar en tenencia, asamblea y acuerdo con la comunidad, escucha el episodio 3 del podcast «Créditos de biodiversidad en México», «¿Con quién lo hago?», en la sección de [podcast](../MULTIMEDIA_PODCASTS_Y_VIDEOS/podcast.md).
+La Ley prevé que, con base en los niveles de certificación, las autoridades definan el acceso de los propietarios a los instrumentos económicos (art. 77 BIS, fracción III).
 
 ## Para seguir
 

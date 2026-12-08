@@ -26,7 +26,7 @@ Sí, en los supuestos del Reglamento (arts. 133, 133 BIS y 134): el propio lista
 
 ## ¿La certificación me da dinero?
 
-No, por sí sola. El certificado reconoce y protege, pero no paga. Los instrumentos económicos a los que se accede dependen del nivel de certificación (art. 77 BIS, fracción III) y de los programas existentes. Existen mecanismos en diseño, como los créditos de biodiversidad, que buscan pagar la conservación en el tiempo.
+No, por sí sola. El certificado reconoce y protege, pero no paga. Los instrumentos económicos a los que se accede dependen del nivel de certificación (art. 77 BIS, fracción III) y de los programas existentes.
 
 ## ¿Necesito ser ejido o comunidad para certificar?
 

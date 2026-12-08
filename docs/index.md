@@ -24,7 +24,7 @@ Para pueblos y comunidades indígenas y afromexicanas, ejidos y comunidades, pro
 | [Guías técnicas y metodologías](../GUIAS_TECNICAS_Y_METODOLOGIAS/) | Los cinco pasos para certificarse, la Estrategia de Manejo y las guías y materiales de apoyo |
 | [Gobernanza y gestión comunitaria](../GOBERNANZA_Y_GESTION_COMUNITARIA/) | La gobernanza del predio certificado, los deberes del propietario y qué sucede una vez certificado |
 | [Formatos, plantillas y herramientas](../FORMATOS_PLANTILLAS_Y_HERRAMIENTAS/) | La lista de documentos del trámite CNANP-00-005-B y el cambio vigente desde julio de 2026 |
-| [Multimedia, podcasts y videos](../MULTIMEDIA_PODCASTS_Y_VIDEOS/) | Videos de la CONANP y el podcast «Créditos de biodiversidad en México» (solo enlaces) |
+| [Multimedia y videos](../MULTIMEDIA_Y_VIDEOS/) | Videos de la CONANP (solo enlaces) |
 | [Administración del repositorio](../ADMINISTRACION_DEL_REPOSITORIO/) | Cómo se actualiza este repositorio |
 
 También puedes ir directo a las [preguntas frecuentes](preguntas-frecuentes.md) o a los [enlaces oficiales](enlaces-oficiales.md) de CONANP y SEMARNAT.

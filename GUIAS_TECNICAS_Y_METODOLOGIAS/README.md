@@ -12,4 +12,4 @@ Metodologías, guías de medición, formatos, listas de verificación y herramie
 
 - [Documentos del trámite](../FORMATOS_PLANTILLAS_Y_HERRAMIENTAS/documentos-del-tramite.md)
 - [Qué es una ADVC](../MARCO_NORMATIVO_Y_CERTIFICACION/que-es-una-advc.md)
-- [Videos](../MULTIMEDIA_PODCASTS_Y_VIDEOS/videos.md)
+- [Videos](../MULTIMEDIA_Y_VIDEOS/videos.md)
