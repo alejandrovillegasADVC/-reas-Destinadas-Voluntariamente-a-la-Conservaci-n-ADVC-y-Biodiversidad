@@ -1,6 +1,6 @@
 # Videos
 
-Videos de la CONANP explicando qué es una ADVC y entregando certificados. **Solo enlaces: ningún archivo de video se guarda en este repositorio.**
+Videos de la CONANP explicando qué es una ADVC y entregando certificados. 
 
 ## Video del portal de CONANP
 
