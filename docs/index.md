@@ -1,10 +1,10 @@
-# Areas Destinadas Voluntariamente a la Conservacion (ADVC)
+# Áreas Destinadas Voluntariamente a la Conservación (ADVC)
 
-Este sitio es una base de conocimiento sobre la certificación de ADVC en México. Aquí puedes encontrar qué son, para qué sirven, de dónde salió la herramienta, cómo se certifica un predio y qué pasa después de certificarlo. Toda la información en un solo lugar, para que todas las personas interesadas en formar una ADVC cuenten con la información necesaria que les ayude a aclarar dudas y a decidir con conocimiento.
+Este sitio es una base de conocimiento sobre la certificación de ADVC en México. Aquí puedes encontrar qué son, para qué sirven, de dónde salió la herramienta, cómo se certifica un predio y qué pasa después de certificarlo. Toda la información en un solo lugar, para que todas las personas interesadas en formar una ADVC cuenten con la información necesaria para aclarar dudas y decidir con conocimiento.
 
 ## ¿Qué es una ADVC?
 
-Un Área Destinada Voluntariamente a la Conservación es un predio cuyos dueños deciden, por su propia voluntad, dedicarlo a la conservación, y que la SEMARNAT, por conducto de la CONANP, reconoce con un certificado como área natural protegida de competencia federal (LGEEPA, arts. 46, fracción XI, 55 BIS y 77 BIS; Reglamento de la LGEEPA en materia de ANP, arts. 126–136).
+Una Área Destinada Voluntariamente a la Conservación es un predio cuyos dueños deciden, por su propia voluntad, dedicarlo a la conservación, y que la SEMARNAT, por conducto de la CONANP, reconoce con un certificado como área natural protegida de competencia federal (LGEEPA, arts. 46, fracción XI, 55 BIS y 77 BIS; Reglamento de la LGEEPA en materia de ANP, arts. 126–136).
 
 Tres cosas que una ADVC **no** es:
 
