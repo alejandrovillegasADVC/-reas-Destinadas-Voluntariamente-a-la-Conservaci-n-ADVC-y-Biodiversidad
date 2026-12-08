@@ -9,7 +9,7 @@ Materiales de apoyo para entender la figura y preparar la solicitud.
 
 ## Guía ciudadana
 
-- **«¿Qué son las Áreas Destinadas a la Conservación?», Terra Peninsular A.C.:** definición y los cinco pasos para certificar. <https://terrapeninsular.org/que-son-las-areas-destinadas-voluntariamente-a-la-conservacion/>
+- **"¿Qué son las Áreas Destinadas a la Conservación?", Terra Peninsular A.C.:** definición y los cinco pasos para certificar. <https://terrapeninsular.org/que-son-las-areas-destinadas-voluntariamente-a-la-conservacion/>
 
 ## Videos
 
