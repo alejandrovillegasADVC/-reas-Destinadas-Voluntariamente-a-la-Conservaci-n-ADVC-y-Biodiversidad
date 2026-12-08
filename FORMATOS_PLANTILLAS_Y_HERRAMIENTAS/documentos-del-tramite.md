@@ -32,13 +32,6 @@ La ficha del trámite pide, en original y copia según el caso:
 - **Fotografías** que permitan identificar las características bióticas y abióticas del predio.
 - **[Estrategia de manejo](../GUIAS_TECNICAS_Y_METODOLOGIAS/estrategia-de-manejo.md)** para la conservación del predio. Según la ficha, debe contener: 1. la zonificación precisando la superficie de cada zona, 2. las acciones de protección, conservación y restauración, y 3. los lineamientos para el uso y aprovechamiento.
 
-## Cambio vigente desde julio de 2026
-
-El acuerdo de SEMARNAT publicado en el DOF el 22 de julio de 2026 (en vigor el 23 de julio) modificó el formato **FF-CNANP-005** (trámite CNANP-00-005-B): homologa las justificaciones técnicas, integra formalmente el diseño de la Estrategia de Manejo y exige los mapas georreferenciados UTM con el datum oficial vigente. No añade obligaciones sustantivas nuevas.
-
-- Acuerdo de simplificación de trámites CONANP (DOF 22 jul 2026): <https://dof.gob.mx/nota_detalle.php?codigo=5794451&fecha=22/07/2026>
-
-**Usa el formato vigente.** Si tienes una versión anterior del formato FF-CNANP-005, descarga el vigente aquí: [CNANP-00-005-B.pdf](CNANP-00-005-B.pdf).
 
 ## Para seguir
 
