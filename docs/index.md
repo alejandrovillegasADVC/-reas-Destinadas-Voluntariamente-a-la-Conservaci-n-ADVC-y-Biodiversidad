@@ -23,7 +23,7 @@ Para pueblos y comunidades indígenas y afromexicanas, ejidos y comunidades, pro
 | [Marco normativo y certificación](../MARCO_NORMATIVO_Y_CERTIFICACION/) | Qué es una ADVC, de dónde salió la herramienta, para qué sirve, quién puede certificar, qué contiene el certificado y los niveles de certificación |
 | [Guías técnicas y metodologías](../GUIAS_TECNICAS_Y_METODOLOGIAS/) | Los cinco pasos para certificarse, la Estrategia de Manejo y las guías y materiales de apoyo |
 | [Gobernanza y gestión comunitaria](../GOBERNANZA_Y_GESTION_COMUNITARIA/) | La gobernanza del predio certificado, los deberes del propietario y qué sucede una vez certificado |
-| [Formatos, plantillas y herramientas](../FORMATOS_PLANTILLAS_Y_HERRAMIENTAS/) | La lista de documentos del trámite CNANP-00-005-B y el cambio vigente desde julio de 2026 |
+| [Formatos, plantillas y herramientas](../FORMATOS_PLANTILLAS_Y_HERRAMIENTAS/) | La lista de documentos del trámite CNANP-00-005-B, las oficinas de CONANP y el cambio vigente desde julio de 2026 |
 | [Multimedia y videos](../MULTIMEDIA_Y_VIDEOS/) | Videos de la CONANP (solo enlaces) |
 | [Administración del repositorio](../ADMINISTRACION_DEL_REPOSITORIO/) | Cómo se actualiza este repositorio |
 

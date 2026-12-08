@@ -6,7 +6,7 @@ No cuesta: la CONANP presenta el proceso como sencillo y gratuito en su portal (
 
 ## ¿Cuánto tarda?
 
-La Ley no fija un plazo para resolver la certificación ADVC. Los plazos de 30 días hábiles / 25 días naturales que aparecen en las notas del acuerdo de simplificación de julio de 2026 corresponden a otros trámites, no a este. Pregunta el tiempo estimado en la oficina regional.
+La ficha oficial del trámite CNANP-00-005-B en gob.mx publica un tiempo de respuesta de **90 días hábiles**. La Ley no fija un plazo de resolución; los plazos de 30 días hábiles / 25 días naturales que aparecen en las notas del acuerdo de simplificación de julio de 2026 corresponden a otros trámites, no a este.
 
 ## ¿Puedo seguir usando mi predio?
 
