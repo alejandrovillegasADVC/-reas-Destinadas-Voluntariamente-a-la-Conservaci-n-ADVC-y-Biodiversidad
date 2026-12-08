@@ -68,8 +68,6 @@ Av. Lázaro Cárdenas 1500 Ferrocarrilera, 91120, Xalapa, Veracruz de Ignacio de
 
 Lunes a viernes de 09:00 a 18:00 horas.
 
-*Nota: el domicilio de Hermosillo aparece en la ficha como «alquiles serdan»; se corrigió a «Aquiles Serdán». Los demás domicilios se reproducen como los muestra la ficha.*
-
 ## Para seguir
 
 - [Documentos del trámite](documentos-del-tramite.md)
