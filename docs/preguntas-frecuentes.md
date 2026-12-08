@@ -10,7 +10,7 @@ La ficha oficial del trámite CNANP-00-005-B publica un tiempo de respuesta de *
 
 ## ¿Puedo seguir usando mi predio?
 
-Sí, conforme a la Estrategia de Manejo: el uso sustentable que la estrategia prevea sigue permitido. Lo que no se permite es el cambio de uso de suelo ni las actividades fuera de la estrategia. La Ley considera a estos predios «áreas productivas dedicadas a una función de interés público» (art. 55 BIS).
+Sí, conforme a la Estrategia de Manejo, el uso sustentable que la estrategia prevea sigue permitido. Lo que no se permite es el cambio de uso de suelo ni las actividades que no estén establecidas en la estrategia de manejo. La Ley considera a estos predios "áreas productivas dedicadas a una función de interés público" (art. 55 BIS).
 
 ## ¿Por cuánto tiempo se certifica?
 
