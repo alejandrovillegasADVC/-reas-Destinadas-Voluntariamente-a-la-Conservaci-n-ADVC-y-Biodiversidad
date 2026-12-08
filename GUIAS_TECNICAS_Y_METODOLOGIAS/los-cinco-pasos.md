@@ -10,7 +10,7 @@ La CONANP resume el proceso en la infografía "¿Cómo certifico mi predio?" en 
 
 ## Tres sectores
 
-La página de la CONANP distingue tres sectores, cada uno con su enlace al formato:
+La página de la CONANP distingue tres sectores para certificar, los cuales son:
 
 - **Social** (ejidos y comunidades que desean certificar sus tierras de uso común).
 - **Privado** (personas físicas y morales que quieren certificar predios de su propiedad).
