@@ -13,7 +13,7 @@ Un Área Destinada Voluntariamente a la Conservación (ADVC) es un predio cuyos 
 
 Es donde más confusión hay:
 
-1. **No es un decreto del gobierno sobre tu tierra.** La iniciativa es del propietario. La certificación es, en palabras de la CONANP, «un proceso unilateral por parte del propietario del predio que quiere destinar a la conservación»; la CONANP participa como fedatario de esa voluntad y de la Estrategia de Manejo, y brinda apoyo y asesoría.
+1. **No es un decreto del gobierno sobre tu tierra.** La iniciativa es del propietario. La certificación es, en palabras de la CONANP, "un proceso unilateral por parte del propietario del predio que quiere destinar a la conservación"; la CONANP participa como fedatario de esa voluntad y de la Estrategia de Manejo, y brinda apoyo y asesoría.
 2. **No te quita la propiedad ni te prohíbe usar el predio.** El predio se administra por su propietario y se maneja conforme a la Estrategia de Manejo definida en el certificado (art. 77 BIS, fracción IV). El uso sustentable que la estrategia prevea sigue permitido; lo que se detiene es el cambio de uso de suelo y las actividades que la estrategia no contempla.
 3. **El certificado, por sí solo, no paga nada.** Certificar no genera un pago automático al propietario.
 
