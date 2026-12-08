@@ -6,9 +6,9 @@ El certificado que emite la CONANP reconoce al predio como área natural protegi
 
 1. Nombre del propietario.
 2. Denominación, ubicación, superficie y colindancias del área.
-3. Características físicas y biológicas generales y el estado de conservación del predio que sustentan la emisión del certificado.
+3. Características físicas y biológicas generales así como el estado de conservación del predio que sustentan la emisión del certificado.
 4. Estrategia de manejo.
-5. Deberes del propietario.
+5. Obligaciones del propietario.
 6. **Vigencia mínima de quince años.**
 
 El certificado queda registrado en el Registro Nacional de Áreas Naturales Protegidas (LGEEPA, art. 74), que integra el registro de los certificados del artículo 77 BIS.
