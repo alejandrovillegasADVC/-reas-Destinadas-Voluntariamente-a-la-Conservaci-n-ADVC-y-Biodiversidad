@@ -2,7 +2,7 @@
 
 Formato de solicitud: **CNANP-00-005-B**, modalidad "Identificación e inclusión de características del predio". Los requisitos y el formato están en el Catálogo Nacional de Trámites, en la siguiente liga  <https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=CNANP-00-005-B>
 
-## El trámite según la ficha oficial de gob.mx
+## El trámite en la ficha oficial de gob.mx
 
 La ficha oficial del trámite en gob.mx lo describe así:
 
