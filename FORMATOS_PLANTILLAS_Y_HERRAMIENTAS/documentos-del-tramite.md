@@ -1,8 +1,6 @@
 # Documentos del trámite CNANP-00-005-B
 
-Formato de solicitud: **CNANP-00-005-B**, modalidad «Identificación e inclusión de características del predio». Los requisitos y el formato están en el Catálogo Nacional de Trámites («Formato B», un enlace por sector en el portal de CONANP): <https://catalogonacional.gob.mx/FichaTramite?traHomoclave=CNANP-00-005-B> y en la ficha oficial de gob.mx: <https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=CNANP-00-005-B>
-
-La CONANP publicó además unas «Recomendaciones para la elaboración de la solicitud de Certificación de ADVC»: <https://advc.conanp.gob.mx/wp-content/uploads/2022/07/RECOMENDACIONES-PARA-LA-ELABORACION-DE-LA-SOLICITUD-DE-CERTIFICACION-DE-ADVC.pdf>
+Formato de solicitud: **CNANP-00-005-B**, modalidad "Identificación e inclusión de características del predio". Los requisitos y el formato están en el Catálogo Nacional de Trámites, en la siguiente liga  <https://www.gob.mx/public/tramites/detalleTramite.xhtml?homoclave=CNANP-00-005-B>
 
 ## El trámite según la ficha oficial de gob.mx
 
