@@ -1,8 +1,8 @@
-# Una vez certificado, qué sucede
+# Una vez certificado el predio, ¿qué sucede?
 
 Certificarse es el principio, no el final. Esto es lo que sigue:
 
-## Deberes del propietario
+## Obligaciones del propietario
 
 Según la presentación de la CONANP sobre ADVC (2017) y el marco del art. 77 BIS, fracción IV:
 
