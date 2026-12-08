@@ -4,9 +4,8 @@ Materiales de apoyo para entender la figura y preparar la solicitud.
 
 ## De la CONANP
 
-- **Presentación «Áreas Destinadas Voluntariamente a la Conservación» (CONANP, agosto de 2017):** qué son, quién puede certificar, compromisos del propietario, estímulos y servicios ambientales. <https://archivos.diputados.gob.mx/Comisiones_LXIII/Agua/Tercer/2.pdf>
+- **Presentación "Áreas Destinadas Voluntariamente a la Conservación" (CONANP, agosto de 2017):** qué son, quién puede certificar, compromisos del propietario, estímulos y servicios ambientales. <https://archivos.diputados.gob.mx/Comisiones_LXIII/Agua/Tercer/2.pdf>
 - **Portal de ADVC de CONANP:** <https://advc.conanp.gob.mx/>
-- **Recomendaciones para la elaboración de la solicitud de certificación de ADVC (CONANP, 2022):** <https://advc.conanp.gob.mx/wp-content/uploads/2022/07/RECOMENDACIONES-PARA-LA-ELABORACION-DE-LA-SOLICITUD-DE-CERTIFICACION-DE-ADVC.pdf>
 
 ## Guía ciudadana
 
