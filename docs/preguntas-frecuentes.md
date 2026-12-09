@@ -33,6 +33,6 @@ No, por sí sola. El certificado reconoce y protege, pero no paga. Los instrumen
 No. Puede certificar cualquier propietario, pueblos y comunidades indígenas y afromexicanas, organizaciones sociales, personas morales públicas o privadas y personas físicas. 
 ## Para seguir
 
-- [Página principal](index.md)
-- [Enlaces oficiales](enlaces-oficiales.md)
-- [Los cinco pasos para certificarse](../Guías%20técnicas%20y%20metodologías/los-cinco-pasos.md)
+- [Página principal](index.html)
+- [Enlaces oficiales](enlaces-oficiales.html)
+- [Los cinco pasos para certificarse](Gu%C3%ADas%20t%C3%A9cnicas%20y%20metodolog%C3%ADas/los-cinco-pasos.html)

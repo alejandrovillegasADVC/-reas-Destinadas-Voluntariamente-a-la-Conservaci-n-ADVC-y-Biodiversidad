@@ -1,0 +1,31 @@
+# Una vez certificado el predio, ¿qué sucede?
+
+Certificarse es el principio, no el final. Esto es lo que sigue:
+
+## Obligaciones del propietario
+
+Según la presentación de la CONANP sobre ADVC (2017) y el marco del art. 77 BIS, fracción IV:
+
+1. Administrar el área certificada y buscar fondos para su financiamiento.
+2. Manejar el área conforme a la Estrategia de Manejo, respetando los usos propuestos en cada zona del predio.
+3. Conservar los ecosistemas.
+4. Presentar un **informe anual** de las acciones de conservación.
+5. Realizar, progresivamente, los **inventarios de la flora y de la fauna** de su predio.
+
+## Lo que hace la CONANP
+
+Brinda asesoría y asistencia técnica; el certificado queda registrado; y el cumplimiento se sigue a través de los informes y la Estrategia de Manejo. La superficie certificada está sujeta a cambios por los artículos 133, 133 BIS y 134 del Reglamento (modificación y cancelación del certificado), según advierte el propio Listado oficial de ADVC.
+
+## Lo que no cambia con el certificado
+
+La propiedad sigue siendo del propietario y la administración del área es suya, conforme a su Estrategia de Manejo. Lo que cambia es el estatus: el predio es un ANP federal, y eso obliga a cumplir lo que el certificado dice.
+
+## Los costos los asume el propietario
+
+El certificado no paga la protección. El propietario asume los costos de vigilar, conservar y reportar, y de buscar fondos para el financiamiento del área.
+
+## Para seguir
+
+- [Qué contiene el certificado y los niveles](../Marco%20normativo%20y%20certificaci%C3%B3n/certificado-y-niveles.html)
+- [Gobernanza y gestión comunitaria](gobernanza-y-comunidad.html)
+- [Preguntas frecuentes](../preguntas-frecuentes.html)

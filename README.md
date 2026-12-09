@@ -7,12 +7,12 @@ Este repositorio reúne, en un solo lugar y con la misma información para todos
 ## Cómo está organizado
 
 - `docs/` — La página principal del sitio y las páginas de uso general (preguntas frecuentes y enlaces oficiales). **La página principal es `docs/index.md`.**
-- `Marco normativo y certificación/` — Qué es una ADVC, su origen, para qué sirve, quién puede certificar, contenido del certificado y niveles.
-- `Guías técnicas y metodologías/` — Los cinco pasos, la Estrategia de Manejo y las guías y materiales.
-- `Gobernanza y gestión comunitaria/` — Gobernanza del predio certificado y qué sucede una vez certificado.
-- `Formatos, plantillas y herramientas/` — Documentos del trámite CNANP-00-005-B.
-- `Multimedia y videos/` — Videos, solo como enlaces (nunca archivos de video dentro del repositorio).
-- `Administración del repositorio/` — Criterios para mantener este repositorio actualizado.
+- `docs/Marco normativo y certificación/` — Qué es una ADVC, su origen, para qué sirve, quién puede certificar, contenido del certificado y niveles.
+- `docs/Guías técnicas y metodologías/` — Los cinco pasos, la Estrategia de Manejo y las guías y materiales.
+- `docs/Gobernanza y gestión comunitaria/` — Gobernanza del predio certificado y qué sucede una vez certificado.
+- `docs/Formatos, plantillas y herramientas/` — Documentos del trámite CNANP-00-005-B.
+- `docs/Multimedia y videos/` — Videos, solo como enlaces (nunca archivos de video dentro del repositorio).
+- `docs/Administración del repositorio/` — Criterios para mantener este repositorio actualizado.
 
 ## Publicación como página
 
