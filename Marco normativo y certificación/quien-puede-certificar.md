@@ -4,7 +4,7 @@ Según el artículo 77 BIS de la LGEEPA, pueden promover una ADVC: pueblos y com
 
 En concreto: ejidos, comunidades, propietarios privados, empresas, organizaciones no gubernamentales y pueblos indígenas — siempre que el predio sea de su propiedad y puedan acreditarlo legalmente.
 
-La CONANP participa como fedatario y asesor: brinda asistencia técnica para la certificación, el establecimiento, la administración y el manejo de las zonas (Reglamento, art. 127, fracción V).
+La CONANP participa como fedatario y asesor: brinda asistencia técnica para el diseño de la Estrategia de Manejo (Reglamento, art. 127, último párrafo).
 
 ## Para seguir
 

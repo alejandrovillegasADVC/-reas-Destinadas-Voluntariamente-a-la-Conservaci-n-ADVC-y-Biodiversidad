@@ -8,7 +8,7 @@ La ficha oficial del trámite en gob.mx publica diez oficinas donde se realiza e
 
 **Comisión Nacional de Áreas Naturales Protegidas — Oficinas Centrales**
 
-Ejercito Nacional 223 Anáhuac I Sección, 11320, Miguel Hidalgo, Ciudad de México.
+Ejército Nacional 223 Anáhuac I Sección, 11320, Miguel Hidalgo, Ciudad de México.
 
 Lunes a viernes de 09:00 a 18:00 horas.
 
@@ -32,7 +32,7 @@ agricultura 1555 Emiliano Zapata, 23070, La Paz, Baja California Sur.
 
 Lunes a viernes de 09:00 a 18:00 horas.
 
-**Dirección regional norte y sierra madre occidental**
+**Dirección Regional Norte y Sierra Madre Occidental**
 
 Guadalupe Victoria 1001 Chihuahua Centro, 31000, Chihuahua, Chihuahua.
 

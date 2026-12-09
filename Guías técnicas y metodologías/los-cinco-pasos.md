@@ -3,7 +3,7 @@
 La CONANP resume el proceso en la infografía "¿Cómo certifico mi predio?" en cinco pasos. Además se presentan tres pasos generales qué son las ADVC, sus beneficios y cómo certifico mi predio.
 
 1. **Descargar y llenar la solicitud con sus anexos.** Está disponible en el portal de la CONANP: <https://advc.conanp.gob.mx/certificacion/>. También se puede descargar directamente de este repositorio: [CNANP-00-005-B.pdf](../Formatos,%20plantillas%20y%20herramientas/CNANP-00-005-B.pdf).
-2. **Enviar la solicitud y los documentos a la CONANP.**. La solicitud se presenta ante las unidades administrativas de la CONANP según la circunscripción territorial donde se ubique el predio (Reglamento, art. 126). El trámite es es presencial en las oficinas regionales y de Áreas Naturales Protegidas a nivel nacional, de lunes a viernes de 09:00 a 18:00 horas, y se puede llamar al 54497000, ext. 17036, en el mismo horario.
+2. **Enviar la solicitud y los documentos a la CONANP.** La solicitud se presenta ante las unidades administrativas de la CONANP según la circunscripción territorial donde se ubique el predio (Reglamento, art. 126). El trámite es presencial en las oficinas regionales y de Áreas Naturales Protegidas a nivel nacional, de lunes a viernes de 09:00 a 18:00 horas, y se puede llamar al 54497000, ext. 17036, en el mismo horario.
 3. **La CONANP recibe, revisa y en su caso provee apoyo técnico.**
 4. **La CONANP, junto con el propietario, realiza una visita de campo al predio.**
 5. **Se expide el certificado, de ser el caso.**

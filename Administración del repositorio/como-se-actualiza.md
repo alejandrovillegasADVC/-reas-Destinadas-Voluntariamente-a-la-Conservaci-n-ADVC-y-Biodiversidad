@@ -6,7 +6,7 @@
 2. En caso de existir una nueva versión de algún documento, video o enlace, se sustituye, no se borra. La versión anterior queda marcada como obsoleta y se conserva como la versión citada.
 3. Si hay un enlace roto queda como registro en revisión. Se busca alguna copia archivada o fuente alternativa y se registra el cambio.
 4. Los huecos de información se registran, no se rellenan. Lo que se buscó y no se encontró queda registrado, con información de dónde buscarlo después.
-6. **Actualización.** Cuando algún tipo de información cambia (ley, formato, cifra, fecha, estado), se actualiza **en los siguientes 15 días hábiles en todas las páginas que lo citan**. Ninguna página cita una versión anterior de información que otra página ya actualizó.
+5. **Actualización.** Cuando algún tipo de información cambia (ley, formato, cifra, fecha, estado), se actualiza **en los siguientes 15 días hábiles en todas las páginas que lo citan**. Ninguna página cita una versión anterior de información que otra página ya actualizó.
 
 ## Permisos e información sensible
 
