@@ -12,3 +12,4 @@ La CONANP participa como fedatario y asesor: brinda asistencia técnica para el 
 - [Los cinco pasos para certificarse](../Gu%C3%ADas%20t%C3%A9cnicas%20y%20metodolog%C3%ADas/los-cinco-pasos.html)
 - [Documentos del trámite](../Formatos,%20plantillas%20y%20herramientas/documentos-del-tramite.html)
 - [Gobernanza y gestión comunitaria](../Gobernanza%20y%20gesti%C3%B3n%20comunitaria/gobernanza-y-comunidad.html)
+- [Consentimiento libre, previo e informado para certificar una ADVC](../Gobernanza%20y%20gesti%C3%B3n%20comunitaria/consentimiento-libre-previo-e-informado.html) — Guía práctica: el paso a paso de la asamblea y los modelos de acta y de carta de consentimiento.

@@ -16,6 +16,8 @@ El propietario administra el área certificada conforme a su Estrategia de Manej
 
 El consentimiento libre, previo e informado (CLPI) no es solo una referencia: es requisito del diseño de este repositorio. Los datos de contacto, las actas de asamblea, los datos de tenencia y de campo de las comunidades son sensibles: no se publican aquí sin consentimiento y no se citan con nombres.
 
+Ver la guía práctica: [Consentimiento libre, previo e informado para certificar una ADVC](consentimiento-libre-previo-e-informado.html) — qué es el CLPI, cuándo se necesita, el paso a paso de la asamblea y los modelos de acta y de carta de consentimiento.
+
 ## Participación y beneficios
 
 La Ley prevé que, con base en los niveles de certificación, las autoridades definan el acceso de los propietarios a los instrumentos económicos (art. 77 BIS, fracción III).
