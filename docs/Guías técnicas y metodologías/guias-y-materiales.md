@@ -18,5 +18,6 @@ Los videos están en la sección [Multimedia y videos](../Multimedia%20y%20video
 ## Para seguir
 
 - [Los cinco pasos para certificarse](los-cinco-pasos.html)
+- [Preparación de la cartografía](preparacion-de-la-cartografia.html) — Guía práctica: datum y zona UTM, polígono y cuadro de construcción, colindancias, traslapes y errores frecuentes.
 - [Documentos del trámite](../Formatos,%20plantillas%20y%20herramientas/documentos-del-tramite.html)
 - [Enlaces oficiales](../enlaces-oficiales.html)

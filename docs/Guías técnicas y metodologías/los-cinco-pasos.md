@@ -24,7 +24,7 @@ La página de la CONANP distingue tres sectores para certificar, los cuales son:
 | 2 | Documento legal que acredite la propiedad del predio | Ver [documentos del trámite](../Formatos,%20plantillas%20y%20herramientas/documentos-del-tramite.html) |
 | 3 | En su caso, la resolución de la asamblea ejidal o comunal en la que se manifieste la voluntad de destinar sus predios a la conservación | Requisito central para ejidos y comunidades (Ley Agraria). Ver la guía práctica: [Consentimiento libre, previo e informado para certificar una ADVC](../Gobernanza%20y%20gestión%20comunitaria/consentimiento-libre-previo-e-informado.html) |
 | 4 | Nombre de las personas autorizadas para realizar actos de administración en el área | |
-| 5 | Denominación, ubicación, superficie y colindancias del área | |
+| 5 | Denominación, ubicación, superficie y colindancias del área | Ver la guía práctica: [Preparación de la cartografía](preparacion-de-la-cartografia.html) — Guía práctica: datum y zona UTM, polígono y cuadro de construcción, colindancias, traslapes y errores frecuentes. |
 | 6 | Descripción de las características físicas y biológicas generales del área | Ecosistemas presentes, especies relevantes, clima, topografía e hidrología (Reglamento, art. 126) |
 | 7 | Estrategia de manejo que incluya la zonificación del área | Zonas núcleo y de amortiguamiento; ver [la Estrategia de Manejo](estrategia-de-manejo.html) |
 | 8 | Plazo por el que se desea certificar el área | **No podrá ser menor a quince años** |
