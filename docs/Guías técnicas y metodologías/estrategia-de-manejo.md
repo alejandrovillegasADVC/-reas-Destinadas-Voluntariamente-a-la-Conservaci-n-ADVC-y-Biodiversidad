@@ -11,6 +11,7 @@ En su elaboración, los interesados pueden contar con la asesoría técnica de l
 ## Para seguir
 
 - [Los cinco pasos para certificarse](los-cinco-pasos.html)
+- [Guía para preparar la Estrategia de Manejo](guia-estrategia-de-manejo.html) — Guía práctica: zonificación y subzonas, acciones, lineamientos, cómo llenar el Anexo 2 y errores frecuentes.
 - [Preparación de la cartografía](preparacion-de-la-cartografia.html) — Guía práctica: datum y zona UTM, polígono y cuadro de construcción, colindancias, traslapes y errores frecuentes.
 - [Documentos del trámite](../Formatos,%20plantillas%20y%20herramientas/documentos-del-tramite.html)
 - [Gobernanza y gestión comunitaria](../Gobernanza%20y%20gesti%C3%B3n%20comunitaria/gobernanza-y-comunidad.html)

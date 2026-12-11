@@ -30,7 +30,7 @@ La ficha del trámite pide, en original y copia según el caso:
 - **Justificación técnica de características relevantes** (solo si se solicita que se reconozca alguna característica dentro del certificado): alta biodiversidad (inventario biológico); importancia biológica con valor cultural; existencia de germoplasma relevante; investigación científica o educación ambiental; carácter silvestre.
 - **Mapa georreferenciado** en coordenadas UTM, con el datum oficial vigente del Sistema Geodésico Nacional, con cuadro de construcción en proporciones legibles. Ver la guía práctica para prepararlo: [Preparación de la cartografía](../Gu%C3%ADas%20t%C3%A9cnicas%20y%20metodolog%C3%ADas/preparacion-de-la-cartografia.html).
 - **Fotografías** que permitan identificar las características bióticas y abióticas del predio.
-- **[Estrategia de manejo](../Gu%C3%ADas%20t%C3%A9cnicas%20y%20metodolog%C3%ADas/estrategia-de-manejo.html)** para la conservación del predio. Según la ficha, debe contener: 1. la zonificación precisando la superficie de cada zona, 2. las acciones de protección, conservación y restauración, y 3. los lineamientos para el uso y aprovechamiento.
+- **[Estrategia de manejo](../Gu%C3%ADas%20t%C3%A9cnicas%20y%20metodolog%C3%ADas/estrategia-de-manejo.html)** para la conservación del predio. Según la ficha, debe contener: 1. la zonificación precisando la superficie de cada zona, 2. las acciones de protección, conservación y restauración, y 3. los lineamientos para el uso y aprovechamiento. Ver la guía práctica para prepararla: [Guía para preparar la Estrategia de Manejo](../Gu%C3%ADas%20t%C3%A9cnicas%20y%20metodolog%C3%ADas/guia-estrategia-de-manejo.html).
 
 
 ## Para seguir

@@ -6,6 +6,7 @@ Metodologías, guías de medición, formatos, listas de verificación y herramie
 
 - [Los cinco pasos para certificarse](los-cinco-pasos.html) — El proceso resumido por la CONANP, los tres sectores y lo que la solicitud debe contener.
 - [La Estrategia de Manejo](estrategia-de-manejo.html) — El corazón del certificado: zonificación, acciones de protección y lineamientos de uso.
+- [Guía para preparar la Estrategia de Manejo](guia-estrategia-de-manejo.html) — Guía práctica: zonificación y subzonas, acciones, lineamientos, cómo llenar el Anexo 2 y errores frecuentes.
 - [Guías y materiales](guias-y-materiales.html) — Presentación de CONANP (2017), recomendaciones para la solicitud y guía ciudadana de Terra Peninsular.
 - [Preparación de la cartografía](preparacion-de-la-cartografia.html) — Guía práctica: datum y zona UTM, polígono y cuadro de construcción, colindancias, traslapes y errores frecuentes.
 

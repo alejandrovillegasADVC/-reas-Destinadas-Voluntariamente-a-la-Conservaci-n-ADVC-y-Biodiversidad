@@ -26,7 +26,7 @@ La página de la CONANP distingue tres sectores para certificar, los cuales son:
 | 4 | Nombre de las personas autorizadas para realizar actos de administración en el área | |
 | 5 | Denominación, ubicación, superficie y colindancias del área | Ver la guía práctica: [Preparación de la cartografía](preparacion-de-la-cartografia.html) — Guía práctica: datum y zona UTM, polígono y cuadro de construcción, colindancias, traslapes y errores frecuentes. |
 | 6 | Descripción de las características físicas y biológicas generales del área | Ecosistemas presentes, especies relevantes, clima, topografía e hidrología (Reglamento, art. 126) |
-| 7 | Estrategia de manejo que incluya la zonificación del área | Zonas núcleo y de amortiguamiento; ver [la Estrategia de Manejo](estrategia-de-manejo.html) |
+| 7 | Estrategia de manejo que incluya la zonificación del área | Zonas núcleo y de amortiguamiento; ver [la Estrategia de Manejo](estrategia-de-manejo.html) y la guía práctica: [Guía para preparar la Estrategia de Manejo](guia-estrategia-de-manejo.html) |
 | 8 | Plazo por el que se desea certificar el área | **No podrá ser menor a quince años** |
 
 ## Para seguir
